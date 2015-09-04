@@ -33,3 +33,22 @@ return array(
 
 );
 ```
+
+### Test it out
+To Verify it's working, feel free to create a controller and map to a route, here is a simple controller example
+
+route.php
+```php
+Route::get('/', 'YoutubeController@index');
+```
+YoutubeController.php
+```php
+class YoutubeController extends BaseController {
+
+    public function index()
+    {
+        dd(Youtube::getVideoInfo(Input::get('vid', 'dQw4w9WgXcQ')));
+    }
+
+}
+```
