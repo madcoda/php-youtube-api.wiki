@@ -21,7 +21,7 @@ In the command line, please run
 ```shell
 php artisan vendor:publish
 ```
-In your `app/config/youtube.php`, you should fill in your api key
+In your `/config/youtube.php`, you should fill in your api key
 ```php
 <?php
 
