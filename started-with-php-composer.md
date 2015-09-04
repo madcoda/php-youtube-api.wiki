@@ -1,4 +1,4 @@
-## Usage in plain PHP project (with composer)
+## Getting started with plain PHP project (with composer)
 ### Install
 Add this package to `composer.json` and run composer update if you haven't already done do.
 ```bash
