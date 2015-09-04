@@ -42,7 +42,7 @@ In `app/Http/routes.php`
 ```php
 Route::get('/', 'YoutubeController@index');
 ```
-In `YoutubeController.php`
+In `app/Http/Controllers/YoutubeController.php`
 ```php
 namespace App\Http\Controllers;
 
