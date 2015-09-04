@@ -37,7 +37,7 @@ return array(
 ### Test it out
 To Verify it's working, feel free to create a controller and map to a route, here is a simple controller example
 
-route.php
+routes.php
 ```php
 Route::get('/', 'YoutubeController@index');
 ```
