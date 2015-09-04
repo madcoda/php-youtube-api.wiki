@@ -36,13 +36,15 @@ return array(
 ### Test it out
 To Verify it's working, feel free to create a controller and map to a route, here is a simple controller example
 
-route.php
+In `app/Http/routes.php`
 ```php
 Route::get('/', 'YoutubeController@index');
 ```
-YoutubeController.php
+In `YoutubeController.php`
 ```php
-class YoutubeController extends BaseController {
+namespace App\Http\Controllers;
+
+class YoutubeController extends Controller {
 
     public function index()
     {
