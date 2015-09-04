@@ -1,3 +1,5 @@
+## Getting started with Laravel 5 project
+
 ### Install
 Add this package to `composer.json` and run composer update if you haven't already done do.
 ```bash
