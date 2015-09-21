@@ -44,7 +44,7 @@ Route::get('/', 'YoutubeController@index');
 ```
 In `app/Http/Controllers/YoutubeController.php`
 ```php
-namespace App\Http\Controllers;
+namespace App\Http\Controller;
 
 class YoutubeController extends Controller {
 
