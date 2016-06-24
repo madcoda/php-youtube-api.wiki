@@ -109,4 +109,4 @@ print_r($search['results']);
 
 ```
 
-The pagination above is quite basic. Depending on what you are trying to achieve; you may want to create a recurssive function that traverses the results.
+The pagination above is quite basic. Depending on what you are trying to achieve; you may want to create a recursive function that traverses the results.
